@@ -1,0 +1,262 @@
+
+MAGIC AGENTS: S.A.M.
+Erzählerhandbuch – Version 4.0-Final
+
+Magische Probleme lösen.
+Ohne dass jemand davon erfährt.
+══════════════════════════════════════
+
+
+SICHERHEIT – BEVOR ES LOSGEHT
+
+Magic Agents lebt von Spannung und Chaos. Aber echtes Unwohlsein
+hat am Tisch nichts zu suchen. Deshalb gilt:
+
+Kalibrierung vor dem Spiel
+Sagt kurz, was euch gefällt und was nicht. Gibt es Dinge, die
+jemand auf keinen Fall im Spiel erleben will (zu gruselig, zu
+laut, zu nah an echten Ängsten)?
+
+X-Karte & Stopp-Signal
+Wenn jemandem etwas zu viel wird:
+→ Sagt laut „Stopp" oder tippt auf eine X-Karte (ein Blatt mit X)
+→ Die Szene endet sofort, ohne Erklärung, ohne Rechtfertigung
+→ Wir machen einen Cut und steigen woanders wieder ein
+
+Spieler schützen ist oberste Priorität
+Kein Spiel der Welt ist wichtiger als das echte Wohlbefinden
+der Menschen am Tisch.
+
+Damit alle wissen, worauf sie sich einlassen:
+Magic Agents enthält Spannung, Zeitdruck und magisches Chaos –
+aber keine echte Gewalt, keine Verletzungen, keine Albträume.
+
+
+══════════════════════════════════════
+
+
+GRUNDREGELN – KURZ UND KNACKIG
+
+DEIN JOB
+Du bist ein Magent der S.A.M. (Sonderabteilung für Magische
+Angelegenheiten). Du löst magische Probleme. Und sorgst dafür,
+dass niemand davon erfährt.
+
+„Wenn jemand davon erfährt, schreibe ich einen Bericht. Einen
+sehr langen." – Glenda
+
+
+WÜRFELN
+Würfle 2W6:
+10+ → läuft wie geplant
+7–9 → klappt, aber…
+6− → das wird unangenehm
+
+„6−? Überraschung. Nicht."
+
+
+AUFMERKSAMKEIT
+Das Tarnfeld schützt euch. Aber wenn ihr auffällt, wird es dünn.
+Je höher die Aufmerksamkeit, desto näher seid ihr dran, entdeckt
+zu werden.
+
+STUFEN
+0–2 → ruhig
+3–4 → misstrauisch
+5 → Erwachsene greifen ein
+6 → AUFGEFLOGEN!
+
+DAS SIEHT SO AUS
+→ jemand zückt ein Handy
+→ jemand stellt Fragen
+→ jemand kommt näher
+→ mehrere Leute bleiben stehen
+
+„Oh, schau mal. Publikum. Genau was wir brauchen."
+
+
+DEIN BEGLEITER
+Dein magischer Begleiter ist deine Magie, dein Freund und
+dein größtes Problem.
+
+STRESS (0–3)
+Stress steigt, wenn:
+→ Magie schiefgeht (7–9 oder 6−)
+→ es laut, chaotisch oder hektisch wird
+→ du ihn überforderst
+
+Bei Stress 3: SOFORT ÜBERLASTUNG.
+→ er wird laut, macht Chaos, löst Magie aus, wird sichtbar
+→ AUFMERKSAMKEIT STEIGT!
+
+„Großartig. Genau so wollte ich das nicht."
+
+
+SPIELZÜGE
+
+RUMSCHNÜFFELN – Magisches untersuchen
+10+ → 3 Hinweise
+7–9 → 1 Hinweis + Problem
+6− → es findet dich zuerst
+
+MAGIE EINSETZEN
+Bevor du würfelst: Aufmerksamkeit +1
+10+ → klappt
+7–9 → klappt + Stress oder Problem
+6− → Chaos + Aufmerksamkeit +2
+„Magie ohne Folgen? Das wäre ja zu einfach."
+
+AUFMERKSAMKEIT SENKEN
+10+ → −2
+7–9 → −1 + Problem
+6− → wird noch auffälliger
+
+BEGLEITER EINSETZEN
+10+ → starke Hilfe
+7–9 → hilft, aber Stress +1
+6− → macht alles schlimmer
+
+NORMAL BLEIBEN
+10+ → niemand merkt was
+7–9 → knapp
+6− → sehr verdächtig
+
+TEAM-EINSATZ
+Du hilfst jemandem. Du würfelst.
+10+ → sie schaffen es und Aufmerksamkeit −1
+7–9 → sie schaffen es, aber du bekommst Stress +1
+6− → ihr macht es schlimmer
+„Teamarbeit. Klingt gut. Ist es selten."
+
+DURCHHALTEN
+Du machst weiter, obwohl alles kippt.
+10+ → du bleibst stabil (kein neuer Stress)
+7–9 → du schaffst es, aber Stress +1
+6− → Kontrolle weg → Überlastung
+„Das war vorhersehbar."
+
+
+MERKSATZ
+Magie hilft – aber macht dich sichtbar.
+„Du willst beides? Dann viel Erfolg."
+
+
+══════════════════════════════════════
+
+
+MISSION: DER KLABAUTERMANN IN DER ELBFÄHRE
+
+
+AUFTRAG
+Magische Störung im Maschinenraum. Normalos werden misstrauisch.
+
+DIE WAHRHEIT
+Ein verängstigter Klabautermann. Kein Gegner. Er hat Angst.
+
+WAS IHN BERUHIGT
+→ leise Stimme
+→ Abstand
+→ Zeit lassen
+→ ehrliches Zuhören
+
+WAS IHN AUFBRINGT
+→ Lärm
+→ viele Menschen
+→ hektische Bewegungen
+→ starke Magie
+
+WAS ER WILL
+→ Ruhe
+→ Abstand
+→ nicht gesehen werden
+
+
+SZENE 1 – ANKUNFT (Aufmerksamkeit: 0)
+→ flackerndes Licht
+→ seltsame Geräusche
+Erste Aktionen führen zu erster Aufmerksamkeit.
+
+SZENE 2 – KONTAKT (Aufmerksamkeit: 1–3)
+→ Klabautermann entdeckt
+→ reagiert panisch
+Bei Aufmerksamkeit 3: Jemand filmt, jemand stellt Fragen.
+„Wir sind jetzt offiziell interessant."
+
+SZENE 3 – ESKALATION (Aufmerksamkeit: 3–5)
+→ Motor fällt aus
+→ Fähre wackelt
+→ Menschen kommen näher
+Bei Begleiter-Stress 3: Lauter magischer Effekt, Aufmerksamkeit +2.
+
+SZENE 4 – ENTSCHEIDUNG
+Was tut ihr?
+→ ruhig mit ihm reden
+→ ihn mit Magie beruhigen (riskant!)
+→ etwas Kreatives versuchen
+
+
+BEI AUFMERKSAMKEIT 6
+AUFGEFLOGEN. Erwachsene greifen ein. Einsatz beendet.
+
+AUSGÄNGE
+GUT → niemand merkt etwas
+MITTEL → jemand erinnert sich
+SCHLECHT → ihr wurdet gesehen
+
+TYPISCHE GUTE LÖSUNG
+→ ruhig bleiben
+→ wenig Magie
+→ Vertrauen aufbauen
+
+„Bericht folgt. Und ja, ich schreibe alles rein."
+
+
+══════════════════════════════════════
+
+
+ERZÄHLER-SPICKZETTEL (nur für die Spielleitung)
+
+
+DEIN JOB
+Mach Druck. Nicht Frust.
+
+SPIELFLUSS
+Szene → Handlung → Aufmerksamkeit → Eskalation
+
+AUFMERKSAMKEIT
++1 → jemand schaut genauer hin
++2 → Problem wird sichtbar
+
+BEGLEITER
+Stress 3 = sofort Überlastung:
+→ laut, Chaos, Magie außer Kontrolle
+
+DEINE ZÜGE
+→ jemand taucht auf
+→ etwas geht schief
+→ Zeit wird knapp
+→ Missverständnis
+→ Begleiter macht Chaos
+
+GOLDENE REGEL
+Es geht nicht darum, die Aufmerksamkeit niedrig zu halten –
+sondern zu entscheiden, wann es sich lohnt, sie zu riskieren.
+
+TEST
+Wenn Spieler sagen: „Das klappt… aber das gibt Ärger" –
+dann läuft es perfekt.
+
+„Wenn es zu einfach ist, machst du etwas falsch."
+
+
+══════════════════════════════════════
+
+
+Magic Agents: S.A.M.
+Ein Erzählspiel für junge Agenten und ihre Begleiter.
+
+Idee & Text: Simon (Warlock Ennig)
+Testfassung V4.0-Final – Autorinnen-Ansichts-Exemplar.
+
+Besucht uns auf DriveThruRPG: Symerion Silberzunge
+══════════════════════════════════════
